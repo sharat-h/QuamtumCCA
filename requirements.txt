@@ -1,0 +1,19 @@
+# Verified working set (tested end-to-end on Python 3.12).
+# The Qiskit stack is pinned for reproducibility; numpy / scipy / scikit-learn /
+# pandas / matplotlib are left unpinned so pip can pick mutually compatible releases.
+
+qiskit==2.5.2
+qiskit-aer==0.17.2
+
+scikit-learn
+scipy
+numpy
+pandas
+matplotlib
+pylatexenc          # needed by circuit.draw("mpl")
+
+# Jupyter kernel support so VS Code can run the notebook against this venv.
+ipykernel
+ipywidgets
+nbformat
+nbconvert
